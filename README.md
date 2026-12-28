@@ -2,6 +2,8 @@
 
 A small React app that shows a blue circle centered inside a yellow square, drawn only with CSS.
 
+**Live demo:** https://xsquarecircle-gamma.vercel.app
+
 ## Features
 
 - The circle stays round and centered at every screen size.
