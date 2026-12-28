@@ -2,8 +2,6 @@
 
 A small React app that shows a blue circle centered inside a yellow square, drawn only with CSS.
 
-The heading in the app is spelled "Sqaure & Circle" on purpose, to match the design this task is based on.
-
 ## Features
 
 - The circle stays round and centered at every screen size.
